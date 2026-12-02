@@ -7,7 +7,7 @@ main:
     url: /experience/
 
   - title: "Blog"
-    url: /blogs/multi-agent-prediction-market.html
+    url: /blogs/multi-agent-prediction-market
 
   - title: "CV"
     url: /cv/
