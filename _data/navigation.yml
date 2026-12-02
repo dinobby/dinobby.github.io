@@ -5,6 +5,9 @@ main:
     
   - title: "Experience"
     url: /experience/
-    
+
+  - title: "Blog"
+    url: /blogs/multi-agent-prediction-market.html
+
   - title: "CV"
     url: /cv/
