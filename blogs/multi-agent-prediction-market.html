@@ -40,14 +40,16 @@ header.hero { padding: 64px 22px 6px; text-align: center; max-width: 940px; }
 h1 { font: 800 58px/1.08 var(--head); margin: 20px 0 22px; letter-spacing: -.015em; }
 h1 .sub { display: block; font: 700 27px/1.3 var(--head); color: #4b4d68; margin-top: 14px; letter-spacing: 0; }
 .dek { font: 500 22px/1.5 var(--head); color: var(--muted); margin: 0 0 24px; }
-.authors { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 auto 12px; justify-content: center; max-width: 700px; }
-.authors a { color: var(--ink); text-decoration: none; }
-.authors a:hover { border-color: #a9cfea; background: #eef6fc; }
+.authors { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0 auto 8px; justify-content: center; max-width: 720px; }
+.authors a { font: 700 17px/1.7 var(--head); color: var(--ink); text-decoration: underline; text-decoration-color: #c9d3df; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.authors a:hover { color: var(--accent-d); text-decoration-color: var(--accent); }
+.authors sup { display: inline-block; }  /* keeps the link underline off the affiliation number */
 .authors sup, .meta sup { font-size: .68em; color: var(--muted); margin-left: 2px; }
-.authors span, .authors a { font: 700 15px/1 var(--head); background: var(--soft); border: 1.5px solid var(--line); border-radius: 99px; padding: 8px 14px; }
 .meta { font: 600 14px/1.5 var(--head); color: var(--muted); }
-.links { display: flex; gap: 10px; justify-content: center; margin: 18px 0 0; }
-.links a { font: 800 15px/1 var(--head); color: #fff; background: var(--ink); border-radius: 99px; padding: 11px 20px; text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 22px 0 16px; }
+.links a { display: inline-flex; align-items: center; gap: 8px; font: 800 15px/1 var(--head); color: #fff; background: var(--ink); border-radius: 99px; padding: 11px 20px; text-decoration: none; }
+.links a:hover { background: #44475f; }
+.links svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
 .links a.todo { color: var(--ink); background: #fff3b8; }
 body.clean .links a.todo { color: #fff; background: var(--ink); padding: 11px 20px; }
 .tldr { background: var(--soft); border: 2.5px solid var(--line); border-radius: 30px; padding: 24px 28px 26px; margin: 38px 0 6px; }
@@ -143,7 +145,7 @@ pre.code .todo { color: #2b2d42; }
 body.clean pre.code .todo { color: inherit; }
 body.clean .todo { background: none; outline: none; padding: 0; }
 body.editing [contenteditable]:hover { outline: 2px dashed #a9cfea; outline-offset: 3px; }
-@media (max-width: 640px) { h1 { font-size: 38px; } h1 .sub { font-size: 21px; } body { font-size: 17.5px; } h2 { font-size: 26px; } }
+@media (max-width: 640px) { h1 { font-size: 38px; } h1 .sub { font-size: 21px; } .authors { gap: 0 14px; } .authors a { font-size: 16px; } body { font-size: 17.5px; } h2 { font-size: 26px; } }
 @media print { nav.toc { display: none; } }
 
 .story blockquote.epi { margin: 8px 0 30px; }
@@ -164,6 +166,7 @@ body.clean .chg { background: none; padding: 0; }
   <h1>Betting Against the Majority<span class="sub">Multi-Agent Prediction Market Reduces Conformity</span></h1>
   <div class="authors"><a href="https://dinobby.github.io/">Justin Chih-Yao Chen<sup>1</sup></a><a href="https://zaidkhan.me/">Zaid Khan<sup>1</sup></a><a href="https://joykirat18.github.io/">Joykirat Singh<sup>1</sup></a><a href="https://runchu-tian.github.io/">Runchu Tian<sup>1</sup></a><a href="https://amy-hyunji.github.io/">Hyunji Lee<sup>1</sup></a><a href="https://esteng.github.io/">Elias Stengel-Eskin<sup>2</sup></a><a href="https://www.cs.unc.edu/~mbansal/">Mohit Bansal<sup>1</sup></a></div>
   <div class="meta"><sup>1</sup>UNC Chapel Hill &nbsp;&nbsp; <sup>2</sup>The University of Texas at Austin</div>
+  <div class="links"><a href="https://arxiv.org/abs/2612.26870"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>arXiv</a><a href="https://github.com/dinobby/ReValue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a></div>
 </header>
 
 <section class="wrap story">
